@@ -1,0 +1,90 @@
+# AWS credentials
+.aws/
+*.pem
+*.key
+
+# Local AWS config 
+config.json
+
+# AWS CLOUDFORMATION / SAM
+# SAM build artifacts
+.aws-sam/
+.sam-cache/
+cdk.out/
+template-packaged.yaml
+
+# CloudFormation packaged template
+packaged-template.yaml
+
+# AWS CDK
+cdk.out/
+cdk.context.json
+*.d.ts.map
+
+# LAMBDA FUNCTIONS
+
+# NodeJS Lambda
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python Lambda
+__pycache__/
+*.pyc
+*.pyo
+*.pytest_cache/
+*.egg-info/
+env/
+venv/
+.venv/
+
+# Go Lambda
+bin/
+*.exe
+
+
+# SERVERLESS FRAMEWORK
+
+.serverless/
+
+
+# TERRAFORM
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.*
+
+# Sensitive Terraform files
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# ENVIRONMENT VARIABLES
+.env
+.env.*
+*.local
+
+# OPERATING SYSTEM
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Linux temp files
+*~
+
+# IDE / EDITOR
+# VSCode
+.vscode/
+.history/
+
+# JetBrains
+.idea/
+
+# BUILD / DIST
+dist/
+build/
+coverage/
